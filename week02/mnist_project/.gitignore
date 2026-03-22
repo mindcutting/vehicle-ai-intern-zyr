@@ -1,0 +1,18 @@
+# 核心：排除数据集和日志（最占空间）
+data/
+runs/
+
+# 排除Python编译文件（自动忽略__pycache__）
+__pycache__/
+*.pyc
+*.pyo
+
+# 排除模型文件（后续保存.pth会自动忽略）
+*.pth
+*.pt
+
+# 排除IDE/系统无用文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
